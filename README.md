@@ -17,9 +17,13 @@
 
 | # | Name / Nome | ORCID | Affiliation / Afiliação | Email | Role / Papel |
 | :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `<PREENCHER AUTOR 1>` | `<ORCID AUTOR 1>` | `<AFILIAÇÃO / INSTITUIÇÃO>` | `<EMAIL AUTOR 1>` | Corresponding author / Autor correspondente |
-| 2 | `<PREENCHER AUTOR 2>` | `<ORCID AUTOR 2>` | `<AFILIAÇÃO / INSTITUIÇÃO>` | `<EMAIL AUTOR 2>` | Co-author / Coautor *(remova/adicione linhas)* |
-| 3 | `<PREENCHER AUTOR 3>` | `<ORCID AUTOR 3>` | `<AFILIAÇÃO / INSTITUIÇÃO>` | `<EMAIL AUTOR 3>` | Co-author / Coautor *(remova/adicione linhas)* |
+| 1 | João Paulo Gianasi | `<ORCID AUTOR 1>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | j237556@dac.unicamp.br | Corresponding author / Autor correspondente |
+| 2 | Dirson Rodrigues Manhaussane | `<ORCID AUTOR 2>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | d188158@dac.unicamp.br | Co-author / Coautor |
+| 3 | Vandeir Aniceto Pinheiro | `<ORCID AUTOR 3>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | v299591@dac.unicamp.br | Co-author / Coautor |
+| 4 | Artur Vitório Andrade Santos | `<ORCID AUTOR 4>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | artur.santos@feagri.unicamp.br | Co-author / Coautor |
+| 5 | Eduardo Fernandes Nunes | `<ORCID AUTOR 5>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | eduardo.nunes@feagri.unicamp.br | Co-author / Coautor |
+| 6 | Daniel Albiero | `<ORCID AUTOR 6>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | daniel.albiero@feagri.unicamp.br | Co-author / Coautor |
+| 7 | Angel Pontin Garcia | `<ORCID AUTOR 7>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | angel.garcia@feagri.unicamp.br | Co-author / Coautor |
 
 > **Publication Identifiers (to be filled upon deposit) / Identificadores de Publicação (preencher após depósito):**
 > - **Manuscript DOI / DOI do Artigo:** `<DEFINIR ARTIGO DOI>`
@@ -137,7 +141,7 @@ python fontes/estatistica_e_figuras.py --metodo-v hsv --dpi 300 --n-boot 10000
 
 ```bibtex
 @article{sumpatiens_sam31_2026,
-  author  = {<PREENCHER AUTORES>},
+  author  = {Gianasi, João Paulo and Manhaussane, Dirson Rodrigues and Pinheiro, Vandeir Aniceto and Santos, Artur Vitório Andrade and Nunes, Eduardo Fernandes and Albiero, Daniel and Garcia, Angel Pontin},
   title   = {Few-Shot SAM 3.1 Segmentation with Semantic Exclusion for Weed Identification in SunPatiens (Impatiens x hybrida)},
   journal = {<DEFINIR PERIÓDICO>},
   year    = {2026},
@@ -145,7 +149,7 @@ python fontes/estatistica_e_figuras.py --metodo-v hsv --dpi 300 --n-boot 10000
 }
 
 @software{sumpatiens_sam31_repo_2026,
-  author  = {<PREENCHER AUTORES>},
+  author  = {Gianasi, João Paulo and Manhaussane, Dirson Rodrigues and Pinheiro, Vandeir Aniceto and Santos, Artur Vitório Andrade and Nunes, Eduardo Fernandes and Albiero, Daniel and Garcia, Angel Pontin},
   title   = {Reproducibility Repository: Few-Shot SAM 3.1 Segmentation with Semantic Exclusion in SunPatiens},
   year    = {2026},
   url     = {https://github.com/EngenheiroAgricola/SunPatiens-dataset},
@@ -153,7 +157,7 @@ python fontes/estatistica_e_figuras.py --metodo-v hsv --dpi 300 --n-boot 10000
 }
 
 @data{sumpatiens_sam31_dataverse_2026,
-  author    = {<PREENCHER AUTORES>},
+  author    = {Gianasi, João Paulo and Manhaussane, Dirson Rodrigues and Pinheiro, Vandeir Aniceto and Santos, Artur Vitório Andrade and Nunes, Eduardo Fernandes and Albiero, Daniel and Garcia, Angel Pontin},
   title     = {SunPatiens Weed Semantic Exclusion Dataset and Experimental Archives},
   publisher = {Dataverse},
   year      = {2026},
