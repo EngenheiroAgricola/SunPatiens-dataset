@@ -15,15 +15,15 @@
 
 ## Authors & Affiliations / Autores e Afiliações
 
-| # | Name / Nome | ORCID | Affiliation / Afiliação | Email | Role / Papel |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | João Paulo Gianasi | `<ORCID AUTOR 1>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | j237556@dac.unicamp.br | Corresponding author / Autor correspondente |
-| 2 | Dirson Rodrigues Manhaussane | `<ORCID AUTOR 2>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | d188158@dac.unicamp.br | Co-author / Coautor |
-| 3 | Vandeir Aniceto Pinheiro | `<ORCID AUTOR 3>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | v299591@dac.unicamp.br | Co-author / Coautor |
-| 4 | Artur Vitório Andrade Santos | `<ORCID AUTOR 4>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | artur.santos@feagri.unicamp.br | Co-author / Coautor |
-| 5 | Eduardo Fernandes Nunes | `<ORCID AUTOR 5>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | eduardo.nunes@feagri.unicamp.br | Co-author / Coautor |
-| 6 | Daniel Albiero | `<ORCID AUTOR 6>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | daniel.albiero@feagri.unicamp.br | Co-author / Coautor |
-| 7 | Angel Pontin Garcia | `<ORCID AUTOR 7>` | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | angel.garcia@feagri.unicamp.br | Co-author / Coautor |
+| # | Name / Nome | Affiliation / Afiliação | Email | Role / Papel |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | João Paulo Gianasi | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | j237556@dac.unicamp.br | Corresponding author / Autor correspondente |
+| 2 | Dirson Rodrigues Manhaussane | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | d188158@dac.unicamp.br | Co-author / Coautor |
+| 3 | Vandeir Aniceto Pinheiro | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | v299591@dac.unicamp.br | Co-author / Coautor |
+| 4 | Artur Vitório Andrade Santos | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | artur.santos@feagri.unicamp.br | Co-author / Coautor |
+| 5 | Eduardo Fernandes Nunes | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | eduardo.nunes@feagri.unicamp.br | Co-author / Coautor |
+| 6 | Daniel Albiero | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | daniel.albiero@feagri.unicamp.br | Co-author / Coautor |
+| 7 | Angel Pontin Garcia | Laboratório de Instrumentação e Controle (LIC), Faculdade de Engenharia Agrícola, Universidade Estadual de Campinas (UNICAMP), Campinas, São Paulo, Brasil | angel.garcia@feagri.unicamp.br | Co-author / Coautor |
 
 > **Publication Identifiers (to be filled upon deposit) / Identificadores de Publicação (preencher após depósito):**
 > - **Manuscript DOI / DOI do Artigo:** `<DEFINIR ARTIGO DOI>`
