@@ -1,0 +1,39 @@
+{
+  "gerado_em_utc": "2026-11-22T01:48:36.308468+00:00",
+  "split_avaliado": "teste_30",
+  "n_imagens": 46,
+  "n_experimentos": 320,
+  "metodos_v": [
+    "hsv",
+    "exg"
+  ],
+  "boundary_f1_tolerancia_px": 5,
+  "iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "arquivos_gerados": {
+    "metricas_por_imagem": "outputs/metricas_por_imagem.csv",
+    "metricas_por_experimento": "outputs/metricas_por_experimento.csv",
+    "metricas_grupo_d": "outputs/metricas_grupo_d_por_categoria.csv",
+    "curva_f1_iou": "outputs/curva_f1_iou.csv",
+    "curva_tradeoff_confianca": "outputs/curva_tradeoff_confianca.csv",
+    "decomposicao_erro": "outputs/decomposicao_erro.csv",
+    "validacao_v_auditoria_manual": "outputs/validacao_v_auditoria_manual.csv"
+  },
+  "auditoria_manual_utc": "2026-11-26T17:52:48.967059+00:00",
+  "auditoria_manual_n_imagens": 40,
+  "auditoria_manual_metodos_v": [
+    "hsv",
+    "exg",
+    "sam31_texto"
+  ]
+}

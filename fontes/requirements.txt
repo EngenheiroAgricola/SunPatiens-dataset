@@ -1,0 +1,47 @@
+# ==============================================================================
+# [EN] Python Dependencies — SunPatiens (SAM 3.1 + Semantic Exclusion)
+# [PT-BR] Dependências Python — SunPatiens (SAM 3.1 + Exclusão Semântica)
+# ==============================================================================
+# [EN] Install from the repository root: pip install -r fontes/requirements.txt
+# [PT-BR] Instalar a partir da raiz do repositório: pip install -r fontes/requirements.txt
+#
+# [EN] Reference runtime verified in manuscript (RTX 4050 Laptop 6 GB VRAM):
+#      Python 3.13.2 | PyTorch 2.6.0+cu124 | Ultralytics 8.4.9
+# [PT-BR] Ambiente de referência verificado no manuscrito (RTX 4050 Laptop 6 GB VRAM):
+#         Python 3.13.2 | PyTorch 2.6.0+cu124 | Ultralytics 8.4.9
+# ==============================================================================
+
+# [EN] Core scientific computing, computer vision, and YAML/.env configuration
+# [PT-BR] Núcleo científico, visão computacional e configuração YAML/.env
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+PyYAML>=6.0.1
+python-dotenv>=1.0.0
+
+# [EN] Inferential statistics (Wilcoxon, Holm-Bonferroni, bootstrap) and 300 DPI figures
+# [PT-BR] Estatística inferencial (Wilcoxon, Holm-Bonferroni, bootstrap) e figuras 300 DPI
+scipy>=1.11.0
+matplotlib>=3.8.0
+
+# [EN] Deep learning, Foundation Models (Group A), and Baselines (Groups B and C)
+# [PT-BR] Aprendizagem profunda, Foundation Models (Grupo A) e Baselines (Grupos B e C)
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.48.0
+huggingface-hub>=0.25.0
+accelerate>=0.30.0
+safetensors>=0.4.0
+ultralytics>=8.3.0
+segmentation-models-pytorch>=0.3.3
+timm>=0.9.16
+einops>=0.7.0
+ftfy>=6.1.0
+
+# [EN] Optional helper for COCO compressed RLE verification
+# [PT-BR] Opcional para verificação/validação auxiliar de RLE comprimido COCO
+# pycocotools>=2.0.7
+
+# [EN] Optional official native SAM 3 / SAM 3.1 backend (installed directly from Meta):
+# [PT-BR] Backend nativo opcional do SAM 3 / SAM 3.1 (instalação direta do repositório oficial):
+# pip install git+https://github.com/facebookresearch/sam3.git

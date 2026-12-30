@@ -1,0 +1,124 @@
+{
+  "gerado_em_utc": "2026-11-13T19:37:54.523400+00:00",
+  "parametros": {
+    "input_dir": "ImagensSumpatiens",
+    "output_dir": "Sumpatiens categorizada",
+    "method": "hsv",
+    "low_threshold_pct": 3.0,
+    "high_threshold_pct": 7.0,
+    "hsv_lower": [
+      25,
+      40,
+      40
+    ],
+    "hsv_upper": [
+      95,
+      255,
+      255
+    ],
+    "exg_threshold": 25.0
+  },
+  "total_imagens": 153,
+  "global_weed_pct": {
+    "n": 153,
+    "percentual_dataset": 100.0,
+    "media": 5.6399,
+    "desvio_padrao": 4.5186,
+    "mediana": 4.835,
+    "iqr": 5.2029,
+    "min": 0.7411,
+    "max": 28.4077
+  },
+  "categorias": {
+    "baixa": {
+      "n": 56,
+      "percentual_dataset": 36.6,
+      "media": 1.7998,
+      "desvio_padrao": 0.5864,
+      "mediana": 1.746,
+      "iqr": 0.8146,
+      "min": 0.7411,
+      "max": 2.9943,
+      "weed_green_exg_pct": {
+        "n": 56,
+        "percentual_dataset": 36.6,
+        "media": 1.7649,
+        "desvio_padrao": 0.8841,
+        "mediana": 1.7097,
+        "iqr": 0.9478,
+        "min": 0.5679,
+        "max": 6.1573
+      },
+      "crop_area_pct": {
+        "n": 56,
+        "percentual_dataset": 36.6,
+        "media": 17.4516,
+        "desvio_padrao": 3.969,
+        "mediana": 16.8691,
+        "iqr": 3.701,
+        "min": 9.7638,
+        "max": 31.1897
+      }
+    },
+    "media": {
+      "n": 54,
+      "percentual_dataset": 35.29,
+      "media": 5.091,
+      "desvio_padrao": 1.0823,
+      "mediana": 5.2575,
+      "iqr": 1.7215,
+      "min": 3.1312,
+      "max": 6.9978,
+      "weed_green_exg_pct": {
+        "n": 54,
+        "percentual_dataset": 35.29,
+        "media": 4.8599,
+        "desvio_padrao": 1.3556,
+        "mediana": 5.1146,
+        "iqr": 2.1155,
+        "min": 2.4374,
+        "max": 7.4277
+      },
+      "crop_area_pct": {
+        "n": 54,
+        "percentual_dataset": 35.29,
+        "media": 20.4712,
+        "desvio_padrao": 9.675,
+        "mediana": 21.6194,
+        "iqr": 7.0718,
+        "min": 3.9364,
+        "max": 52.2971
+      }
+    },
+    "alta": {
+      "n": 43,
+      "percentual_dataset": 28.1,
+      "media": 11.3302,
+      "desvio_padrao": 4.3319,
+      "mediana": 10.0459,
+      "iqr": 4.4193,
+      "min": 7.0073,
+      "max": 28.4077,
+      "weed_green_exg_pct": {
+        "n": 43,
+        "percentual_dataset": 28.1,
+        "media": 11.4642,
+        "desvio_padrao": 4.7787,
+        "mediana": 10.5006,
+        "iqr": 4.2539,
+        "min": 6.1255,
+        "max": 32.8367
+      },
+      "crop_area_pct": {
+        "n": 43,
+        "percentual_dataset": 28.1,
+        "media": 16.5221,
+        "desvio_padrao": 11.1167,
+        "mediana": 20.5977,
+        "iqr": 20.4393,
+        "min": 4.6439,
+        "max": 33.7375
+      }
+    }
+  }
+}

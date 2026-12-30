@@ -1,0 +1,70 @@
+{
+  "gerado_em_utc": "2026-11-15T15:48:15.019744+00:00",
+  "subconjunto_utilizado": "val_calibracao",
+  "n_imagens_calibracao": 15,
+  "image_ids_calibracao": [
+    "20260407_081748",
+    "20260407_081824",
+    "20260409_090647",
+    "20260409_103410",
+    "20260421_123138",
+    "20260422_100049",
+    "20260429_164548",
+    "20260513_171440",
+    "20260528_102842",
+    "20260529_110414",
+    "20260603_085449",
+    "20260619_075946",
+    "20260622_120542",
+    "20260701_092059",
+    "20260702_150446"
+  ],
+  "modo_referencia_externa": false,
+  "escala_max_lado_calibracao": 1024,
+  "hsv_padrao": {
+    "h_min": 25,
+    "h_max": 95,
+    "s_min": 40,
+    "s_max": 255,
+    "v_min": 40,
+    "v_max": 255
+  },
+  "exg_padrao": {
+    "limiar": 25.0
+  },
+  "hsv_calibrado": {
+    "h_min": 30,
+    "h_max": 90,
+    "s_min": 25,
+    "s_max": 255,
+    "v_min": 25,
+    "v_max": 255
+  },
+  "metricas_hsv_calibrado": {
+    "score": 0.983416,
+    "recall_folhagem": 0.989162,
+    "especificidade_solo": 1.0,
+    "rejeicao_petalas": 1.0,
+    "estabilidade_morfologica": 0.918342
+  },
+  "exg_calibrado": {
+    "limiar": 30.0
+  },
+  "metricas_exg_calibrado": {
+    "score": 0.96785,
+    "recall_folhagem": 0.979876,
+    "especificidade_solo": 1.0,
+    "rejeicao_petalas": 0.891257,
+    "estabilidade_morfologica": 0.948075
+  },
+  "concordancia_hsv_vs_exg_iou_medio": 0.83977,
+  "morfologia": {
+    "kernel_formato": "rect",
+    "kernel_tamanho": 3,
+    "abertura_iteracoes": 1,
+    "fechamento_iteracoes": 1,
+    "area_minima_px": 50,
+    "aplicar_em_cultura": true,
+    "aplicar_em_invasora": true
+  }
+}

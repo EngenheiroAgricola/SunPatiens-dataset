@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software, dataset, or experimental outputs, please cite both the associated manuscript and this repository. / Se você utilizar este código, conjunto de dados ou resultados experimentais, cite o manuscrito associado e este repositório."
+type: software
+title: "Few-Shot SAM 3.1 Segmentation with Semantic Exclusion for Weed Identification in SunPatiens (Impatiens x hybrida)"
+abstract: >-
+  Reproducible code, annotated RGB image dataset (N=153, 3,029 crop polygons),
+  independent manual weed audit (n=40, 1,374 weed polygons), statistical tables, and
+  300 DPI publication figures for indirect weed detection via semantic exclusion
+  (M_weed = V \ M_crop) using Promptable Concept Segmentation (SAM 3.1 / SAM 3)
+  compared against supervised, open-vocabulary, and hybrid baselines.
+authors:
+  - family-names: "<PREENCHER SOBRENOME AUTOR 1>"
+    given-names: "<PREENCHER NOME AUTOR 1>"
+    orcid: "https://orcid.org/<PREENCHER ORCID AUTOR 1>"
+    affiliation: "<PREENCHER AFILIAÇÃO / INSTITUIÇÃO>"
+    email: "<PREENCHER EMAIL AUTOR 1>"
+  # Add additional co-authors following the template below / Adicione coautores conforme o modelo:
+  # - family-names: "<PREENCHER SOBRENOME AUTOR 2>"
+  #   given-names: "<PREENCHER NOME AUTOR 2>"
+  #   orcid: "https://orcid.org/<PREENCHER ORCID AUTOR 2>"
+  #   affiliation: "<PREENCHER AFILIAÇÃO / INSTITUIÇÃO>"
+version: "1.0.0"
+date-released: "2026-12-30"
+doi: "<DEFINIR DOI>"
+repository-code: "https://github.com/EngenheiroAgricola/SunPatiens-dataset"
+url: "<DEFINIR DATAVERSE DOI>"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - SunPatiens
+  - Impatiens x hybrida
+  - semantic exclusion
+  - SAM 3.1
+  - Promptable Concept Segmentation
+  - few-shot learning
+  - site-specific weed management
+  - precision agriculture
+  - spot-spraying
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "<PREENCHER SOBRENOME AUTOR 1>"
+      given-names: "<PREENCHER NOME AUTOR 1>"
+      orcid: "https://orcid.org/<PREENCHER ORCID AUTOR 1>"
+  title: "Few-Shot SAM 3.1 Segmentation with Semantic Exclusion for Weed Identification in SunPatiens (Impatiens x hybrida)"
+  journal: "<DEFINIR PERIÓDICO>"
+  year: 2026
+  doi: "<DEFINIR ARTIGO DOI>"

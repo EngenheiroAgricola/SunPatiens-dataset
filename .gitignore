@@ -1,0 +1,58 @@
+# ==============================================================================
+# [EN] Git Ignore Rules — SunPatiens (SAM 3.1 + Semantic Exclusion)
+# [PT-BR] Regras do Git Ignore — SunPatiens (SAM 3.1 + Exclusão Semântica)
+# ==============================================================================
+
+# [EN] Secrets and environment files | [PT-BR] Segredos e variáveis de ambiente
+.env
+*.env
+!.env.example
+
+# [EN] Python cache & virtual environments | [PT-BR] Cache Python e ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# [EN] Heavy model weights & checkpoints (hosted on Dataverse / Hugging Face)
+# [PT-BR] Pesos pesados e checkpoints (arquivados no Dataverse / Hugging Face)
+checkpoints/
+weights/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.ts
+
+# [EN] Regenerable dataset duplicates (rebuilt from ImagensSumpatiens/ by Steps 1-3)
+# [PT-BR] Duplicatas regeneráveis de datasets (recriadas a partir de ImagensSumpatiens/)
+Sumpatiens categorizada/baixa/
+Sumpatiens categorizada/media/
+Sumpatiens categorizada/alta/
+Sumpatiens_70_30/treino_70/
+Sumpatiens_70_30/teste_30/
+Sumpatiens_70_30/teste_30_por_categoria/
+Sumpatiens_FewShot/K_*/
+datasets_convertidos/coco/
+datasets_convertidos/yolo_seg/
+datasets_convertidos/masks_png/
+
+# [EN] Heavy prediction caches (keep only indice_experimentos.csv)
+# [PT-BR] Caches pesados de predições (manter apenas indice_experimentos.csv)
+cache_predicoes/grupo*/
+cache_predicoes/mascara_vegetacao_sam31/
+cache_predicoes/*/
+
+# [EN] Duplicate raw JPGs in manual audit (40/40 byte-identical to ImagensSumpatiens/)
+# [PT-BR] Cópias JPG duplicadas na auditoria manual (40/40 idênticas a ImagensSumpatiens/)
+outputs/auditoria_manual/imagens_para_anotar/*.jpg
+
+# [EN] OS / Editor noise | [PT-BR] Arquivos temporários do SO / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.tmp
+*.log

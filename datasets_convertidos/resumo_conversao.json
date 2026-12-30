@@ -1,0 +1,388 @@
+{
+  "coco": {
+    "full_treino_efetivo": {
+      "arquivo": "datasets_convertidos/coco/full_supervision/treino_efetivo.json",
+      "n_imagens": 92,
+      "n_instancias": 1832
+    },
+    "full_val_calibracao": {
+      "arquivo": "datasets_convertidos/coco/full_supervision/val_calibracao.json",
+      "n_imagens": 15,
+      "n_instancias": 343
+    },
+    "full_teste_30": {
+      "arquivo": "datasets_convertidos/coco/full_supervision/teste_30.json",
+      "n_imagens": 46,
+      "n_instancias": 854
+    },
+    "full_treino_70": {
+      "arquivo": "datasets_convertidos/coco/full_supervision/treino_70.json",
+      "n_imagens": 107,
+      "n_instancias": 2175
+    },
+    "teste_30_baixa": {
+      "arquivo": "datasets_convertidos/coco/teste_30_por_categoria/teste_30_baixa.json",
+      "n_imagens": 17,
+      "n_instancias": 314
+    },
+    "teste_30_media": {
+      "arquivo": "datasets_convertidos/coco/teste_30_por_categoria/teste_30_media.json",
+      "n_imagens": 16,
+      "n_instancias": 288
+    },
+    "teste_30_alta": {
+      "arquivo": "datasets_convertidos/coco/teste_30_por_categoria/teste_30_alta.json",
+      "n_imagens": 13,
+      "n_instancias": 252
+    },
+    "fewshot_planta_unica_K_01": {
+      "arquivo": "datasets_convertidos/coco/fewshot_planta_unica/K_01.json",
+      "n_imagens": 1,
+      "n_instancias": 1
+    },
+    "fewshot_cena_isolada_K_01": {
+      "arquivo": "datasets_convertidos/coco/fewshot_cena_isolada/K_01.json",
+      "n_imagens": 1,
+      "n_instancias": 1
+    },
+    "fewshot_planta_unica_K_03": {
+      "arquivo": "datasets_convertidos/coco/fewshot_planta_unica/K_03.json",
+      "n_imagens": 3,
+      "n_instancias": 3
+    },
+    "fewshot_cena_isolada_K_03": {
+      "arquivo": "datasets_convertidos/coco/fewshot_cena_isolada/K_03.json",
+      "n_imagens": 3,
+      "n_instancias": 3
+    },
+    "fewshot_planta_unica_K_05": {
+      "arquivo": "datasets_convertidos/coco/fewshot_planta_unica/K_05.json",
+      "n_imagens": 5,
+      "n_instancias": 5
+    },
+    "fewshot_cena_isolada_K_05": {
+      "arquivo": "datasets_convertidos/coco/fewshot_cena_isolada/K_05.json",
+      "n_imagens": 5,
+      "n_instancias": 5
+    },
+    "fewshot_planta_unica_K_10": {
+      "arquivo": "datasets_convertidos/coco/fewshot_planta_unica/K_10.json",
+      "n_imagens": 10,
+      "n_instancias": 10
+    },
+    "fewshot_cena_isolada_K_10": {
+      "arquivo": "datasets_convertidos/coco/fewshot_cena_isolada/K_10.json",
+      "n_imagens": 10,
+      "n_instancias": 10
+    },
+    "fewshot_planta_unica_K_20": {
+      "arquivo": "datasets_convertidos/coco/fewshot_planta_unica/K_20.json",
+      "n_imagens": 20,
+      "n_instancias": 20
+    },
+    "fewshot_cena_isolada_K_20": {
+      "arquivo": "datasets_convertidos/coco/fewshot_cena_isolada/K_20.json",
+      "n_imagens": 20,
+      "n_instancias": 20
+    },
+    "fewshot_seed_42_K_01": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_42/K_01.json",
+      "n_imagens": 1,
+      "n_instancias": 4
+    },
+    "fewshot_seed_42_K_03": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_42/K_03.json",
+      "n_imagens": 3,
+      "n_instancias": 29
+    },
+    "fewshot_seed_42_K_05": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_42/K_05.json",
+      "n_imagens": 5,
+      "n_instancias": 108
+    },
+    "fewshot_seed_42_K_10": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_42/K_10.json",
+      "n_imagens": 10,
+      "n_instancias": 221
+    },
+    "fewshot_seed_42_K_20": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_42/K_20.json",
+      "n_imagens": 20,
+      "n_instancias": 451
+    },
+    "fewshot_seed_43_K_01": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_43/K_01.json",
+      "n_imagens": 1,
+      "n_instancias": 25
+    },
+    "fewshot_seed_43_K_03": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_43/K_03.json",
+      "n_imagens": 3,
+      "n_instancias": 98
+    },
+    "fewshot_seed_43_K_05": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_43/K_05.json",
+      "n_imagens": 5,
+      "n_instancias": 159
+    },
+    "fewshot_seed_43_K_10": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_43/K_10.json",
+      "n_imagens": 10,
+      "n_instancias": 253
+    },
+    "fewshot_seed_43_K_20": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_43/K_20.json",
+      "n_imagens": 20,
+      "n_instancias": 415
+    },
+    "fewshot_seed_44_K_01": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_44/K_01.json",
+      "n_imagens": 1,
+      "n_instancias": 25
+    },
+    "fewshot_seed_44_K_03": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_44/K_03.json",
+      "n_imagens": 3,
+      "n_instancias": 53
+    },
+    "fewshot_seed_44_K_05": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_44/K_05.json",
+      "n_imagens": 5,
+      "n_instancias": 77
+    },
+    "fewshot_seed_44_K_10": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_44/K_10.json",
+      "n_imagens": 10,
+      "n_instancias": 183
+    },
+    "fewshot_seed_44_K_20": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_44/K_20.json",
+      "n_imagens": 20,
+      "n_instancias": 378
+    },
+    "fewshot_seed_45_K_01": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_45/K_01.json",
+      "n_imagens": 1,
+      "n_instancias": 12
+    },
+    "fewshot_seed_45_K_03": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_45/K_03.json",
+      "n_imagens": 3,
+      "n_instancias": 59
+    },
+    "fewshot_seed_45_K_05": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_45/K_05.json",
+      "n_imagens": 5,
+      "n_instancias": 87
+    },
+    "fewshot_seed_45_K_10": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_45/K_10.json",
+      "n_imagens": 10,
+      "n_instancias": 218
+    },
+    "fewshot_seed_45_K_20": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_45/K_20.json",
+      "n_imagens": 20,
+      "n_instancias": 450
+    },
+    "fewshot_seed_46_K_01": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_46/K_01.json",
+      "n_imagens": 1,
+      "n_instancias": 9
+    },
+    "fewshot_seed_46_K_03": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_46/K_03.json",
+      "n_imagens": 3,
+      "n_instancias": 56
+    },
+    "fewshot_seed_46_K_05": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_46/K_05.json",
+      "n_imagens": 5,
+      "n_instancias": 112
+    },
+    "fewshot_seed_46_K_10": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_46/K_10.json",
+      "n_imagens": 10,
+      "n_instancias": 197
+    },
+    "fewshot_seed_46_K_20": {
+      "arquivo": "datasets_convertidos/coco/fewshot_por_seed/seed_46/K_20.json",
+      "n_imagens": 20,
+      "n_instancias": 429
+    }
+  },
+  "yolo_seg": {
+    "full_treino_efetivo": {
+      "n_imagens": 92,
+      "n_instancias": 1832
+    },
+    "full_val_calibracao": {
+      "n_imagens": 15,
+      "n_instancias": 343
+    },
+    "full_teste_30": {
+      "n_imagens": 46,
+      "n_instancias": 854
+    },
+    "teste_30_baixa": {
+      "n_imagens": 17,
+      "n_instancias": 314
+    },
+    "teste_30_media": {
+      "n_imagens": 16,
+      "n_instancias": 288
+    },
+    "teste_30_alta": {
+      "n_imagens": 13,
+      "n_instancias": 252
+    },
+    "fewshot_planta_unica_K_01": {
+      "n_imagens": 1,
+      "n_instancias": 1
+    },
+    "fewshot_cena_isolada_K_01": {
+      "n_imagens": 1,
+      "n_instancias": 1
+    },
+    "fewshot_planta_unica_K_03": {
+      "n_imagens": 3,
+      "n_instancias": 3
+    },
+    "fewshot_cena_isolada_K_03": {
+      "n_imagens": 3,
+      "n_instancias": 3
+    },
+    "fewshot_planta_unica_K_05": {
+      "n_imagens": 5,
+      "n_instancias": 5
+    },
+    "fewshot_cena_isolada_K_05": {
+      "n_imagens": 5,
+      "n_instancias": 5
+    },
+    "fewshot_planta_unica_K_10": {
+      "n_imagens": 10,
+      "n_instancias": 10
+    },
+    "fewshot_cena_isolada_K_10": {
+      "n_imagens": 10,
+      "n_instancias": 10
+    },
+    "fewshot_planta_unica_K_20": {
+      "n_imagens": 20,
+      "n_instancias": 20
+    },
+    "fewshot_cena_isolada_K_20": {
+      "n_imagens": 20,
+      "n_instancias": 20
+    },
+    "fewshot_seed_42_K_01": {
+      "n_imagens": 1,
+      "n_instancias": 4
+    },
+    "fewshot_seed_42_K_03": {
+      "n_imagens": 3,
+      "n_instancias": 29
+    },
+    "fewshot_seed_42_K_05": {
+      "n_imagens": 5,
+      "n_instancias": 108
+    },
+    "fewshot_seed_42_K_10": {
+      "n_imagens": 10,
+      "n_instancias": 221
+    },
+    "fewshot_seed_42_K_20": {
+      "n_imagens": 20,
+      "n_instancias": 451
+    },
+    "fewshot_seed_43_K_01": {
+      "n_imagens": 1,
+      "n_instancias": 25
+    },
+    "fewshot_seed_43_K_03": {
+      "n_imagens": 3,
+      "n_instancias": 98
+    },
+    "fewshot_seed_43_K_05": {
+      "n_imagens": 5,
+      "n_instancias": 159
+    },
+    "fewshot_seed_43_K_10": {
+      "n_imagens": 10,
+      "n_instancias": 253
+    },
+    "fewshot_seed_43_K_20": {
+      "n_imagens": 20,
+      "n_instancias": 415
+    },
+    "fewshot_seed_44_K_01": {
+      "n_imagens": 1,
+      "n_instancias": 25
+    },
+    "fewshot_seed_44_K_03": {
+      "n_imagens": 3,
+      "n_instancias": 53
+    },
+    "fewshot_seed_44_K_05": {
+      "n_imagens": 5,
+      "n_instancias": 77
+    },
+    "fewshot_seed_44_K_10": {
+      "n_imagens": 10,
+      "n_instancias": 183
+    },
+    "fewshot_seed_44_K_20": {
+      "n_imagens": 20,
+      "n_instancias": 378
+    },
+    "fewshot_seed_45_K_01": {
+      "n_imagens": 1,
+      "n_instancias": 12
+    },
+    "fewshot_seed_45_K_03": {
+      "n_imagens": 3,
+      "n_instancias": 59
+    },
+    "fewshot_seed_45_K_05": {
+      "n_imagens": 5,
+      "n_instancias": 87
+    },
+    "fewshot_seed_45_K_10": {
+      "n_imagens": 10,
+      "n_instancias": 218
+    },
+    "fewshot_seed_45_K_20": {
+      "n_imagens": 20,
+      "n_instancias": 450
+    },
+    "fewshot_seed_46_K_01": {
+      "n_imagens": 1,
+      "n_instancias": 9
+    },
+    "fewshot_seed_46_K_03": {
+      "n_imagens": 3,
+      "n_instancias": 56
+    },
+    "fewshot_seed_46_K_05": {
+      "n_imagens": 5,
+      "n_instancias": 112
+    },
+    "fewshot_seed_46_K_10": {
+      "n_imagens": 10,
+      "n_instancias": 197
+    },
+    "fewshot_seed_46_K_20": {
+      "n_imagens": 20,
+      "n_instancias": 429
+    }
+  },
+  "masks_png": {
+    "full_treino_efetivo": 92,
+    "full_val_calibracao": 15,
+    "full_teste_30": 46,
+    "teste_30_baixa": 17,
+    "teste_30_media": 16,
+    "teste_30_alta": 13
+  }
+}

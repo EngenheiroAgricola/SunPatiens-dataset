@@ -1,0 +1,274 @@
+# ==============================================================================
+# [EN] Central Configuration for the Scientific Experiment:
+#      Weed Detection in SunPatiens via Semantic Exclusion (SAM 3.1)
+# [PT-BR] Configuração Central do Experimento Científico:
+#         Detecção de Plantas Invasoras em SunPatiens via Exclusão Semântica (SAM 3.1)
+# ==============================================================================
+# [EN] All paths are strictly RELATIVE to the repository root (PROJECT_ROOT).
+#      Secrets (such as HF_TOKEN) MUST be loaded exclusively via .env / os.getenv.
+# [PT-BR] Todas as rotas são estritamente RELATIVAS à raiz do repositório.
+#         Credenciais (como HF_TOKEN) devem ser carregadas exclusivamente via .env / os.getenv.
+#
+# Authors / Autores:        <PREENCHER AUTORES>
+# Repository DOI:           <DEFINIR DOI>
+# Dataverse DOI:            <DEFINIR DATAVERSE DOI>
+# Manuscript DOI:           <DEFINIR ARTIGO DOI>
+# License / Licença:        MIT (Code) / CC-BY-4.0 (Dataset & Figures)
+# ==============================================================================
+
+# [EN] Project metadata and global runtime defaults | [PT-BR] Metadados do projeto e padrões globais
+projeto:
+  nome: "Detecção de Plantas Invasoras em SunPatiens via Exclusão Semântica"
+  cultura: "SunPatiens (Impatiens x hybrida)"
+  rotulo_classe_unica: "sunpatiens"
+  env_file: ".env"
+  hf_token_env_var: "HF_TOKEN"
+  device_padrao: "cuda"
+
+# [EN] Relative directory and manifest paths | [PT-BR] Caminhos relativos de diretórios e manifestos
+caminhos:
+  dados_brutos: "ImagensSumpatiens"
+  categorizacao_dir: "Sumpatiens categorizada"
+  categorizacao_csv: "Sumpatiens categorizada/relatorio_categorizacao_densidade_verde.csv"
+  split_dir: "Sumpatiens_70_30"
+  treino_70_dir: "Sumpatiens_70_30/treino_70"
+  teste_30_dir: "Sumpatiens_70_30/teste_30"
+  teste_30_por_categoria_dir: "Sumpatiens_70_30/teste_30_por_categoria"
+  manifest_split_csv: "Sumpatiens_70_30/manifest_split_70_30.csv"
+  resumo_split_json: "Sumpatiens_70_30/resumo_split_70_30.json"
+  fewshot_dir: "Sumpatiens_FewShot"
+  manifest_fewshot_seeds_json: "Sumpatiens_FewShot/manifest_fewshot_seeds.json"
+  manifest_fewshot_planta_unica_csv: "Sumpatiens_FewShot/manifest_fewshot_planta_unica.csv"
+  datasets_convertidos_dir: "datasets_convertidos"
+  coco_dir: "datasets_convertidos/coco"
+  yolo_seg_dir: "datasets_convertidos/yolo_seg"
+  masks_png_dir: "datasets_convertidos/masks_png"
+  cache_predicoes_dir: "cache_predicoes"
+  checkpoints_dir: "checkpoints"
+  resultados_dir: "outputs"
+  figuras_dir: "outputs/figuras"
+  parametros_v_calibrados_json: "outputs/parametros_v_calibrados.json"
+
+# [EN] Experimental design: deterministic seeds, K values, infestation strata, 70/30 split
+# [PT-BR] Delineamento experimental: sementes determinísticas, valores de K, estratos e divisão 70/30
+experimento:
+  seeds: [42, 43, 44, 45, 46]
+  seed_principal: 42
+  k_valores: [1, 3, 5, 10, 20]
+  categorias_densidade: ["baixa", "media", "alta"]
+  # [EN] Fixed thresholds near empirical tertiles of D_inv (P33.3=2.75%, P66.7=6.23%)
+  # [PT-BR] Limiares fixos próximos aos tercis empíricos de D_inv (P33,3=2,75%, P66,7=6,23%)
+  limiares_densidade_pct:
+    baixa_max_exclusivo: 3.0
+    media_max_inclusivo: 7.0
+  split_70_30:
+    test_ratio: 0.30
+    val_per_category: 5
+    margin_ratio_planta_unica: 0.15
+
+# [EN] Semantic exclusion rule (M_weed = V \ M_crop) and V-mask calibration restricted to val_calibracao
+# [PT-BR] Regra de exclusão semântica (M_invasora = V \ M_cultura) e calibração de V restrita a val_calibracao
+exclusao_semantica:
+  equacao_operacional: "M_invasora = V - M_cultura"
+  subconjunto_calibracao: "val_calibracao"
+  metodos_vegetacao: ["hsv", "exg", "sam31_texto"]
+  # [EN] Default HSV bounds (OpenCV scale: H in [0,179], S/V in [0,255])
+  # [PT-BR] Limiares HSV padrão (escala OpenCV: H em [0,179], S/V em [0,255])
+  hsv_padrao:
+    h_min: 25
+    h_max: 95
+    s_min: 40
+    s_max: 255
+    v_min: 40
+    v_max: 255
+  # [EN] Excess Green (ExG) index following Woebbecke et al. (1995)
+  # [PT-BR] Índice Excess Green (ExG) conforme Woebbecke et al. (1995)
+  exg_padrao:
+    formula: "2*G - R - B"
+    limiar: 25.0
+  # [EN] Grid search space evaluated ONLY on val_calibracao (n=15) to prevent test leakage
+  # [PT-BR] Grade de busca avaliada APENAS em val_calibracao (n=15) para evitar vazamento de teste
+  calibracao_grid:
+    hsv:
+      h_min: [20, 25, 30, 35]
+      h_max: [85, 90, 95, 100]
+      s_min: [25, 35, 40, 50, 60]
+      v_min: [25, 35, 40, 50]
+    exg:
+      limiar: [10.0, 15.0, 20.0, 25.0, 30.0, 35.0, 40.0]
+  # [EN] Identical morphological post-processing applied fairly to ALL evaluated models
+  # [PT-BR] Pós-processamento morfológico idêntico aplicado de forma justa a TODOS os modelos
+  morfologia:
+    identica_para_todos_modelos: true
+    kernel_formato: "rect"
+    kernel_tamanho: 3
+    abertura_iteracoes: 1
+    fechamento_iteracoes: 1
+    area_minima_px: 50
+    aplicar_em_cultura: true
+    aplicar_em_invasora: true
+
+# [EN] Positive-only English textual prompts for SAM 3 / SAM 3.1 PCS and open-vocabulary baselines
+# [PT-BR] Prompts textuais positivos em inglês para SAM 3 / SAM 3.1 PCS e modelos open-vocabulary
+prompts_sam:
+  prompts_texto_sunpatiens:
+    - "sunpatiens plant"
+    - "impatiens ornamental plant"
+    - "flowering impatiens bedding plant"
+    - "ornamental sunpatiens foliage and flowers"
+    - "potted or bedded impatiens plant"
+  prompt_principal: "sunpatiens plant"
+  prompts_vegetacao_v:
+    - "green plant foliage"
+    - "green leaves and weeds"
+
+# [EN] Model architectures and regimes (Groups A, B, C, and D)
+# [PT-BR] Arquiteturas de modelos e regimes experimentais (Grupos A, B, C e D)
+modelos:
+  # [EN] Group A: Proposed PCS Foundation Models (no gradient updates)
+  # [PT-BR] Grupo A: Modelos Fundacionais PCS Propostos (sem atualização por gradiente)
+  grupo_a_sam:
+    repo_id: "facebook/sam3.1"
+    baseline_sam3_repo_id: "facebook/sam3"
+    regimes_sam31:
+      - "zero_shot_texto"
+      - "few_shot_exemplar"
+      - "texto_mais_exemplar"
+      - "mascara_vegetacao_v_sam31"
+    regimes_sam3:
+      - "zero_shot_texto"
+      - "few_shot_exemplar"
+      - "texto_mais_exemplar"
+    precisao_inferencia: "bfloat16"
+    limiar_confianca_grid: [0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.70]
+    limiar_confianca_padrao: 0.30
+    limiar_mascara_binaria: 0.50
+    max_instancias_por_imagem: 100
+    multiplex_imagens_estaticas: false
+
+  # [EN] Group B: Classical Supervised Segmentation Baselines (few-shot & full supervision)
+  # [PT-BR] Grupo B: Baselines Supervisionados Clássicos (few-shot e supervisão completa)
+  grupo_b_supervisionados:
+    yolov8_seg:
+      variantes: ["yolov8n-seg", "yolov8s-seg", "yolov8m-seg"]
+      pesos_iniciais: ["yolov8n-seg.pt", "yolov8s-seg.pt", "yolov8m-seg.pt"]
+      imgsz: 1024
+      epochs_full: 100
+      epochs_fewshot: 80
+      patience_early_stopping: 20
+      batch_size: 8
+      optimizer: "AdamW"
+      lr0: 0.001
+      weight_decay: 0.0005
+      conf_grid: [0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.60]
+      conf_padrao: 0.25
+      iou_nms: 0.60
+      retina_masks: true
+
+    yolo11_seg:
+      variantes: ["yolo11n-seg", "yolo11s-seg", "yolo11m-seg"]
+      pesos_iniciais: ["yolo11n-seg.pt", "yolo11s-seg.pt", "yolo11m-seg.pt"]
+      imgsz: 1024
+      epochs_full: 100
+      epochs_fewshot: 80
+      patience_early_stopping: 20
+      batch_size: 8
+      optimizer: "AdamW"
+      lr0: 0.001
+      weight_decay: 0.0005
+      conf_grid: [0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.60]
+      conf_padrao: 0.25
+      iou_nms: 0.60
+      retina_masks: true
+
+    mask_rcnn:
+      nome: "mask_rcnn_r50_fpn"
+      backbone: "resnet50_fpn"
+      pesos_pretrained: "COCO_V1"
+      min_size: 800
+      max_size: 1333
+      epochs_full: 50
+      epochs_fewshot: 40
+      patience_early_stopping: 10
+      batch_size: 4
+      optimizer: "SGD"
+      lr: 0.005
+      momentum: 0.9
+      weight_decay: 0.0001
+      score_thresh_grid: [0.20, 0.30, 0.40, 0.50, 0.60, 0.70]
+      score_thresh_padrao: 0.50
+      mask_thresh: 0.50
+
+    unet:
+      nome: "unet_resnet34"
+      arquitetura: "Unet"
+      encoder: "resnet34"
+      encoder_weights: "imagenet"
+      input_size: [1024, 1024]
+      epochs_full: 80
+      epochs_fewshot: 60
+      patience_early_stopping: 15
+      batch_size: 4
+      optimizer: "AdamW"
+      lr: 0.0003
+      weight_decay: 0.0001
+      loss: "bce_dice"
+      prob_thresh_grid: [0.30, 0.40, 0.50, 0.60, 0.70]
+      prob_thresh_padrao: 0.50
+
+  # [EN] Group C: Open-Vocabulary and Hybrid Detector->SAM Pipelines
+  # [PT-BR] Grupo C: Arquiteturas Open-Vocabulary e Pipeline Híbrido Detector->SAM
+  grupo_c_open_vocab_e_hibridos:
+    grounding_dino_sam:
+      grounding_dino_repo_id: "IDEA-Research/grounding-dino-base"
+      sam_repo_id: "facebook/sam-vit-huge"
+      box_threshold_grid: [0.20, 0.25, 0.30, 0.35, 0.40]
+      box_threshold_padrao: 0.30
+      text_threshold: 0.25
+      regimes: ["zero_shot_texto"]
+
+    yoloe:
+      variante: "yoloe-11s-seg"
+      pesos_iniciais: "yoloe-11s-seg.pt"
+      imgsz: 1024
+      epochs_fewshot: 60
+      epochs_full: 80
+      patience_early_stopping: 15
+      batch_size: 8
+      conf_grid: [0.15, 0.20, 0.25, 0.30, 0.40, 0.50]
+      conf_padrao: 0.25
+      regimes: ["zero_shot_texto", "few_shot_exemplar", "full_supervision"]
+
+    hibrido_yolo_sam:
+      detector_base: "yolo11s-seg"
+      refinador_sam_repo_id: "facebook/sam3.1"
+      fallback_sam_repo_id: "facebook/sam-vit-base"
+      box_conf_padrao: 0.25
+      dilatacao_bbox_pct: 0.05
+      regimes: ["few_shot", "full_supervision"]
+
+  # [EN] Group D: Disaggregated evaluation across weed infestation strata
+  # [PT-BR] Grupo D: Avaliação desagregada por estratos de infestação de plantas daninhas
+  grupo_d_estratificado:
+    diretorio_teste_por_categoria: "Sumpatiens_70_30/teste_30_por_categoria"
+    categorias: ["baixa", "media", "alta"]
+    avaliar_todos_modelos: true
+
+# [EN] GPU latency and peak VRAM benchmarking parameters
+# [PT-BR] Parâmetros de medição de latência e pico de VRAM em GPU
+benchmark_desempenho:
+  warmup_execucoes: 10
+  sincronizar_cuda: true
+  medir_pico_vram: true
+
+# [EN] Inferential statistics, error decomposition, and Q1 figure rendering parameters
+# [PT-BR] Parâmetros de estatística inferencial, decomposição de erro e geração de figuras Q1
+avaliacao_estatistica:
+  metrica_prioritaria_cultura: "recall"
+  iou_thresholds: [0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95]
+  boundary_f1_tolerancia_px: 5
+  bootstrap_iteracoes: 10000
+  nivel_significancia_alpha: 0.05
+  correcao_multiplas_comparacoes: "holm"
+  subconjunto_decomposicao_erro_n: 40
+  dpi_figuras: 300

@@ -1,0 +1,28 @@
+# ==============================================================================
+# [EN] Git Attributes — Consistent line endings and binary asset handling
+# [PT-BR] Atributos do Git — Finais de linha consistentes e arquivos binários
+# ==============================================================================
+
+# Text files (LF normalization)
+*.py   text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.csv  text eol=lf
+*.json text eol=lf
+*.cff  text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.env.example text eol=lf
+LICENSE text eol=lf
+
+# Binary assets (all images are < 7 MB; Git LFS optional)
+*.jpg binary
+*.png binary
+*.jpeg binary
+
+# [EN] Optional Git LFS note: if you prefer storing ImagensSumpatiens/ in LFS,
+#      install Git LFS and uncomment the lines below before the first commit:
+# *.jpg filter=lfs diff=lfs merge=lfs -text
+# *.png filter=lfs diff=lfs merge=lfs -text

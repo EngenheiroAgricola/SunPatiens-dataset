@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "test_ratio_alvo": 0.3,
+  "total_imagens": 153,
+  "treino_70": {
+    "total": 107,
+    "percentual": 69.93,
+    "por_categoria": {
+      "baixa": 39,
+      "media": 38,
+      "alta": 30
+    },
+    "val_calibracao_por_categoria": {
+      "baixa": 5,
+      "media": 5,
+      "alta": 5
+    },
+    "treino_efetivo_total": 92,
+    "diretorio": "Sumpatiens_70_30/treino_70"
+  },
+  "teste_30": {
+    "total": 46,
+    "percentual": 30.07,
+    "por_categoria": {
+      "baixa": 17,
+      "media": 16,
+      "alta": 13
+    },
+    "diretorio": "Sumpatiens_70_30/teste_30",
+    "diretorio_por_categoria": "Sumpatiens_70_30/teste_30_por_categoria"
+  }
+}

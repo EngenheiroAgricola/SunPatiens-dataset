@@ -1,0 +1,37 @@
+{
+  "gerado_em_utc": "2026-11-22T01:51:08.490213+00:00",
+  "bootstrap_iteracoes": 10000,
+  "nivel_significancia_alpha": 0.05,
+  "correcao_multiplas_comparacoes": "holm-bonferroni",
+  "dpi_figuras": 300,
+  "metodo_v_figuras": "hsv",
+  "n_configuracoes_agregadas": 160,
+  "n_comparacoes_pareadas": 6660,
+  "figuras_geradas": {
+    "fig1_curvas_aprendizado": "outputs/figuras/fig1_curvas_aprendizado_K.png",
+    "fig2_sensibilidade_iou": "outputs/figuras/fig2_sensibilidade_iou.png",
+    "fig3_tradeoff_confianca": "outputs/figuras/fig3_tradeoff_recall_precisao_invasora.png",
+    "fig4_pareto_acuracia_latencia": "outputs/figuras/fig4_pareto_acuracia_latencia.png",
+    "fig5_grupo_d_estratos": "outputs/figuras/fig5_grupo_d_estratos.png",
+    "fig6_qualitativo_melhor_resultado": "outputs/figuras/fig6_qualitativo_melhor_resultado.png",
+    "fig7_exemplares_fewshot": "outputs/figuras/fig7_exemplares_fewshot_planta_unica.png"
+  },
+  "figuras_geradas_ptbr": {
+    "fig1_curvas_aprendizado": "outputs/figuras/ptbr/fig1_curvas_aprendizado_K.png",
+    "fig2_sensibilidade_iou": "outputs/figuras/ptbr/fig2_sensibilidade_iou.png",
+    "fig3_tradeoff_confianca": "outputs/figuras/ptbr/fig3_tradeoff_recall_precisao_invasora.png",
+    "fig4_pareto_acuracia_latencia": "outputs/figuras/ptbr/fig4_pareto_acuracia_latencia.png",
+    "fig5_grupo_d_estratos": "outputs/figuras/ptbr/fig5_grupo_d_estratos.png",
+    "fig6_qualitativo_melhor_resultado": "outputs/figuras/ptbr/fig6_qualitativo_melhor_resultado.png",
+    "fig7_exemplares_fewshot": "outputs/figuras/ptbr/fig7_exemplares_fewshot_planta_unica.png"
+  },
+  "figuras_geradas_en": {
+    "fig1_curvas_aprendizado": "outputs/figuras/en/fig1_curvas_aprendizado_K.png",
+    "fig2_sensibilidade_iou": "outputs/figuras/en/fig2_sensibilidade_iou.png",
+    "fig3_tradeoff_confianca": "outputs/figuras/en/fig3_tradeoff_recall_precisao_invasora.png",
+    "fig4_pareto_acuracia_latencia": "outputs/figuras/en/fig4_pareto_acuracia_latencia.png",
+    "fig5_grupo_d_estratos": "outputs/figuras/en/fig5_grupo_d_estratos.png",
+    "fig6_qualitativo_melhor_resultado": "outputs/figuras/en/fig6_qualitativo_melhor_resultado.png",
+    "fig7_exemplares_fewshot": "outputs/figuras/en/fig7_exemplares_fewshot_planta_unica.png"
+  }
+}
